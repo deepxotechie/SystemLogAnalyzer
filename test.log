@@ -1,0 +1,5 @@
+2026-11-30 09:00:00 INFO System started successfully
+2026-11-30 09:01:00 WARNING CPU usage reached 75 percent
+2026-11-30 09:02:00 ERROR Database connection failed
+2026-11-30 09:03:00 CRITICAL Server memory exhausted
+2026-11-30 09:04:00 INFO Connection restored
